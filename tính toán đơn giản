@@ -1,0 +1,14 @@
+# Khởi tạo Git
+git init
+
+# Thêm tất cả tệp
+git add .
+
+# Commit các thay đổi
+git commit -m "Initial commit: Add simple calculator"
+
+# Liên kết với repository trên GitHub (thay YOUR-USERNAME và simple-calculator bằng thông tin của bạn)
+git remote add origin https://github.com/YOUR-USERNAME/simple-calculator.git
+
+# Đẩy mã nguồn lên GitHub
+git push -u origin main
